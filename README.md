@@ -35,9 +35,6 @@ npm run dev
    ```bash
    # Create database
    php bin/console doctrine:database:create --if-not-exists
-
-   # Create tables (Handles reserved 'order' keyword conflicts)
-   php fix_schema.php
    ```
 
 ### 4. Seed Demo Data
